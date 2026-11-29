@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sarfk.connectsys.cloud/sitemap.xml
+Sitemap: https://sarfk-new-website.onrender.com/sitemap.xml

@@ -6,3 +6,26 @@ services:
     runtime: static
     buildCommand: "true"
     staticPublishPath: ./dist
+    headers:
+      # صفحات الموقع: تُراجَع مع كل زيارة ليظهر أي تحديث فور النشر
+      - path: /
+        name: Cache-Control
+        value: "public, max-age=0, must-revalidate"
+      - path: /*.html
+        name: Cache-Control
+        value: "public, max-age=0, must-revalidate"
+      # الخطوط: الأسماء والمحتوى لا يتغيران
+      - path: /assets/fonts/*.woff2
+        name: Cache-Control
+        value: "public, max-age=31536000, immutable"
+      # الشعار وصورة المشاركة
+      - path: /assets/*.png
+        name: Cache-Control
+        value: "public, max-age=604800"
+      # الأنماط والسكربتات في الجذر
+      - path: /*.css
+        name: Cache-Control
+        value: "public, max-age=86400"
+      - path: /*.js
+        name: Cache-Control
+        value: "public, max-age=86400"
