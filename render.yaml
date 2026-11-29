@@ -1,0 +1,8 @@
+# نشر موقع صرفك على Render كموقع ثابت.
+# الملفات جاهزة داخل dist، ولذلك لا يوجد أمر بناء حقيقي.
+services:
+  - type: web
+    name: sarfk
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: ./dist
