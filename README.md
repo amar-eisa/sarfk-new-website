@@ -31,7 +31,7 @@
 
 Render ← الخدمة ← Settings ← Custom Domains ← أضف `sarfk.connectsys.cloud`، ثم أضف في منطقة DNS سجل `CNAME` باسم `sarfk` يشير إلى الاسم الذي يعطيه Render. شهادة TLS تُصدر تلقائياً.
 
-إلى أن يُربط الدومين، تشير `canonical` و`og:url` في الصفحات و`robots.txt` و`sitemap.xml` إلى `https://sarfk-new-website.onrender.com`. بعد ربط الدومين استبدل هذا الرابط في الملفات الخمسة كلها.
+الدومين مربوط، وتشير `canonical` و`og:url` في الصفحات و`robots.txt` و`sitemap.xml` إلى `https://sarfk.connectsys.cloud`.
 
 ## تحديث المحتوى
 
